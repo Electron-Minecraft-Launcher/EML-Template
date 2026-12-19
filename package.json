@@ -4,7 +4,7 @@
   "author": "GoldFrite",
   "description": "Template launcher with EML Lib",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "MIT",
   "main": "dist-electron/main.js",
   "scripts": {
@@ -107,22 +107,22 @@
     }
   },
   "dependencies": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "electron-log": "^5.4.4",
-    "electron-updater": "^6.8.9",
+    "electron-updater": "^6.8.11",
     "eml-lib": "^2.7.4",
-    "marked": "^18.1.1",
+    "marked": "^18.4.2",
     "skinview3d": "^3.4.2",
-    "svelte": "^5.57.2"
+    "svelte": "^5.62.0"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "electron": "^44.9.0",
-    "electron-builder": "^26.15.3",
-    "prettier": "^3.9.10",
-    "sass-embedded": "^1.105.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "prettier": "^3.10.3",
+    "sass-embedded": "^1.109.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.4",
-    "vite-plugin-electron": "^1.1.2"
+    "vite": "^8.4.4",
+    "vite-plugin-electron": "^1.2.0"
   }
 }
